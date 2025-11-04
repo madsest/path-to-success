@@ -1,0 +1,189 @@
+/*CSS BY MADI ESTIS*/
+/* IMPORTED FONTS */
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Kavoon&display=swap');
+/* CSS RESET */
+html, body, div, span, applet, object, iframe,
+h1, h2, h3, h4, h5, h6, p, blockquote, pre,
+a, abbr, acronym, address, big, cite, code,
+del, dfn, em, img, ins, kbd, q, s, samp,
+small, strike, strong, sub, sup, tt, var,
+b, u, i, center,
+dl, dt, dd, ol, ul, li,
+fieldset, form, label, legend,
+table, caption, tbody, tfoot, thead, tr, th, td,
+article, aside, canvas, details, embed, 
+figure, figcaption, footer, header, hgroup, 
+menu, nav, output, ruby, section, summary,
+time, mark, audio, video {
+	margin: 0;
+	padding: 0;
+	border: 0;
+	font-size: 100%;
+	font: inherit;
+	vertical-align: baseline;
+}
+article, aside, details, figcaption, figure, 
+footer, header, hgroup, menu, nav, section {
+	display: block;
+}
+body {
+	line-height: 1;
+}
+ol, ul {
+	list-style: none;
+}
+blockquote, q {
+	quotes: none;
+}
+blockquote:before, blockquote:after,
+q:before, q:after {
+	content: '';
+	content: none;
+}
+table {
+	border-collapse: collapse;
+	border-spacing: 0;
+}
+/* ROOT VARIABLES */
+:root{
+    --teal: #4CA7C0;
+    --purple:  #484FB7;
+    --lavender: #6B8FE7;
+    --yellow: #E9BB57;
+    --pink: #D9526F;
+    --dk-gray: #1E1E1E;
+    --white: #ffffff;
+}
+/* GLOBAL STYLES (mobile first/small) */
+body{
+    background-color: var(--lavender);
+    color: var(--dk-gray);
+    max-width: 450px;
+    text-align: left;
+}
+h1, h2{
+    font-family: Kavoon;
+}
+a, p, h3, h4, li{
+    font-family: Inter;
+}
+h1{
+    font-size: 3em;
+}
+nav h2{
+    font-size: 1.5em;
+}
+h2{
+    font-size: 2em;
+    color: var(--white);
+    padding-left: 1em;
+}
+h3{
+    font-size: 1.5em;
+    color: var(--yellow);
+    font-weight: bold;
+    padding-left: 1em;
+}
+h4{
+    font-size: 1.15em;
+    color: var(--purple);
+    font-weight: bold;
+    padding: 1em 0 1em 0;
+}
+header{
+    color: var(--white);
+    background-color: var(--purple);
+    text-align: center;
+    padding: 20px;
+}
+main{
+    background-color: var(--purple);
+}
+#menu{
+    background-color: var(--yellow);
+    text-align: center;
+    padding: .5em;
+}
+#menu h2{
+    color: var(--dk-gray);
+    font-style: italic;
+}
+#menu a{
+    text-decoration-line: none;
+    display: block;
+    background-color: var(--white);
+    width: 400p;
+    color: var(--purple);
+    font-weight: bold;
+    padding: 1em 0;
+    margin: 10px;
+}
+div{
+    background-color: var(--white);
+    margin: 1em;
+    padding: 2em;
+    border-radius: 25px;
+}
+#whyChooseUs{
+    background-color: var(--pink);
+    color: var(--white);
+}
+#whyChooseUs ul{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 1rem;
+}
+#whyChooseUs li{
+    display: flex;
+    justify-content: center;
+    align-items: stretch; 
+    display: block;
+    text-align: center;
+    padding: 2em;
+    margin: .5em;
+    border-radius: 25px;
+    color:var(--dk-gray);
+    font-weight: bold;
+}
+#personalized{
+    background-color: var(--teal)
+}
+#proven{
+    background-color: var(--lavender);
+}
+#supportive{
+    background-color: var(--yellow);
+}
+#flexible{
+    background-color: var(--white);
+}
+#pricing table{
+    background-color: var(--yellow);
+    display: flex;
+    margin: 2em;
+    padding: 1em;
+    justify-content: center;
+}
+#pricing td{
+    background-color: var(--white);
+}
+#firstStep{
+    background-color: var(--pink);
+    color: var(--white);
+    text-align: left;
+}
+#firstStep a{
+    text-align: center;
+}
+footer{
+    background-color: var(--purple);
+    color: var(--white);
+    display: flex;
+    align-items: stretch;
+    justify-content: center;
+    padding: 1em;
+    gap: .5em;
+}
+footer a{
+    color: var(--white);
+}
